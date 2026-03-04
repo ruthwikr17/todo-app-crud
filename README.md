@@ -3,7 +3,7 @@
 A full-stack task management application built with **Node.js**, **Express**, and **SQLite**.  
 This project features custom JWT authentication and a responsive frontend for managing personal productivity.
 
-## 🚀 Features
+## Features
 
 - **Secure Authentication:** User registration and login using `bcryptjs` for password hashing and `jsonwebtoken` (JWT) for stateless session management.
 - **Custom Middleware:** Protected routes via a custom `authMiddleware` that verifies tokens before allowing access to user data.
@@ -11,14 +11,14 @@ This project features custom JWT authentication and a responsive frontend for ma
 - **Database Integration:** Utilizes `node:sqlite` for high-performance, synchronized database operations.
 - **Persistent Storage:** Designed to move from in-memory testing to persistent `.db` file storage.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend:** Node.js, Express.js
 - **Database:** SQLite (via `node:sqlite`)
 - **Security:** JSON Web Tokens (JWT), Bcrypt.js
 - **Frontend:** Vanilla HTML5, CSS3, JavaScript (Fetch API)
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 ├── src/
@@ -35,7 +35,7 @@ This project features custom JWT authentication and a responsive frontend for ma
 └── .env                       # Environment variables (Secrets)
 ```
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 1. **Clone the repository**
    ```bash
@@ -62,7 +62,7 @@ This project features custom JWT authentication and a responsive frontend for ma
    ```
    The app will be available at `http://localhost:8000`.
 
-## 🔑 API Endpoints
+## API Endpoints
 
 ### Auth
 - `POST /auth/register` – Create a new account
@@ -73,6 +73,11 @@ This project features custom JWT authentication and a responsive frontend for ma
 - `POST /todos` – Add a new task
 - `PUT /todos/:id` – Update task status (Complete/Open)
 - `DELETE /todos/:id` – Remove a task
+
+## Credits
+
+* **Frontend**: Original UI design and frontend logic by [jamezmca](https://github.com/jamezmca).
+* **Backend**: Custom Node.js/Express API and SQLite integration developed by [Ruthvik](https://github.com/ruthwikr17).
 
 ## 📝 License
 
